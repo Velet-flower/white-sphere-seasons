@@ -5,13 +5,17 @@
 > 这个项目是我用 **Vibe Coding（vibecoding）** 的方式做出来的：我负责描述画面、给方向和不断挑问题，AI 负责写代码、调试和迭代。  
 > 从一颗白色球体开始，一点点长成草坪、花田、樱花树、池塘、萤火虫和四季。
 
+> **▶ 在线看（进入自动播放 16 秒演示）**：https://velet-flower.github.io/white-sphere-seasons/
+
 ## 演示视频
 
-[![点击播放：白球花园四季演示](demo/cover.jpg)](demo/demo.mp4)
+[![点击进入在线页面](demo/cover.jpg)](https://velet-flower.github.io/white-sphere-seasons/)
 
-[▶ 播放 16 秒演示视频（demo/demo.mp4）](demo/demo.mp4)
+[▶ 在线播放 16 秒演示](https://velet-flower.github.io/white-sphere-seasons/)
 
-打开在线页面时会先自动播放这段 16 秒演示，右上角可以跳过。视频里会依次经过春、夏、秋、冬，能看到花球慢慢转、花瓣和萤火虫在动。
+打开在线页面会自动播放这段 16 秒演示，右上角可以跳过。视频里会依次经过春、夏、秋、冬，能看到花球慢慢转、花瓣和萤火虫在动。
+
+GitHub 的文件页不能直接预览 7 MB 的 mp4，点封面或上面的在线地址即可播放；`demo/demo.mp4` 只是源文件。
 
 ## 它是什么样的
 
